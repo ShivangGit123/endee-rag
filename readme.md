@@ -8,6 +8,12 @@ A **production-style Retrieval-Augmented Generation (RAG) application** that all
 
 The system converts PDF content into vector embeddings, stores them in the **Endee vector database**, retrieves the most relevant sections, and uses a **Groq LLM** to generate accurate answers.
 
+**Documentation**
+
+  - For more details about Endee and vector search:
+
+    https://docs.endee.io/
+
 ---
 
 # 🧠 Problem Statement
